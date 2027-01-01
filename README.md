@@ -24,6 +24,7 @@ Test runs also write Allure result files to `allure-results`. Generate the HTML 
 
 ## Scenarios and locators
 
+- Page objects for login, inventory, product details, cart, and checkout are in `pages/saucedemo.page.js`; tests use these to keep actions and UI locators organized.
 - **End-to-end (5):** complete purchase, sort by price, inspect/add from product details, logout, and validate two-item checkout totals.
 - **Integration (1):** verify selected products and cart badge across inventory and cart pages.
 - **Component-focused UI (1):** scope locators to the backpack product card and verify its Add to cart/Remove state and cart count.
