@@ -1,0 +1,4 @@
+{
+  "name": "SauceDemo Playwright Report",
+  "output": "./allure-report"
+}
